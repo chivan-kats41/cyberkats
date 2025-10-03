@@ -1,0 +1,8 @@
+{
+  "name": "cyberkats-website",
+  "version": "1.0.0",
+  "description": "Cyber Kats Website with Contact Form",
+  "dependencies": {
+    "nodemailer": "^6.9.7"
+  }
+}

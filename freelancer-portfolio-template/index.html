@@ -1,0 +1,1507 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Cyber kats - Freelancer Portfolio</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body data-spy="scroll" data-target=".navbar" data-offset="51">
+   <!-- Navbar Start -->
+<nav class="navbar fixed-top shadow-lg navbar-expand-lg bg-white navbar-light py-2 py-lg-0 px-lg-5">
+    <div class="container-fluid">
+        <!-- Logo/Brand -->
+        <a href="index.html" class="navbar-brand ml-lg-3 d-flex align-items-center">
+            <div class="logo-container">
+                <h1 class="m-0 display-5 font-weight-bold">
+                    <span class="text-primary">Cyber</span><span class="text-dark">Kats</span>
+                </h1>
+                <small class="d-block text-muted" style="font-size: 0.7rem; margin-top: -8px; letter-spacing: 2px;">Full-Stack Developer</small>
+            </div>
+        </a>
+        
+        <!-- Mobile Toggle Button -->
+        <button type="button" class="navbar-toggler border-0" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        
+        <!-- Navigation Menu -->
+        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
+            <div class="navbar-nav m-auto py-0">
+                <a href="#home" class="nav-item nav-link active px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-home d-lg-none mr-2"></i>Home
+                </a>
+                <a href="#about" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-user d-lg-none mr-2"></i>About
+                </a>
+                <a href="#qualification" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-award d-lg-none mr-2"></i>Qualifications
+                </a>
+                <a href="#skill" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-cogs d-lg-none mr-2"></i>Skills
+                </a>
+                <a href="#service" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-briefcase d-lg-none mr-2"></i>Services
+                </a>
+                <a href="#portfolio" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-folder d-lg-none mr-2"></i>Portfolio
+                </a>
+                <a href="#testimonial" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-star d-lg-none mr-2"></i>Testimonials
+                </a>
+                <a href="#blog" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-blog d-lg-none mr-2"></i>Blog
+                </a>
+                <a href="#contact" class="nav-item nav-link px-lg-3 py-3 py-lg-4">
+                    <i class="fa fa-envelope d-lg-none mr-2"></i>Contact
+                </a>
+            </div>
+            
+            <!-- CTA Buttons -->
+            <div class="d-flex align-items-center flex-column flex-lg-row mt-3 mt-lg-0">
+                <a href="seek.html" class="btn btn-primary px-4 py-2 mr-lg-2 mb-2 mb-lg-0 btn-hire">
+                    <i class="fa fa-user-tie mr-2"></i>Hire Me
+                </a>
+                <a href="#contact" class="btn btn-outline-primary px-4 py-2 d-none d-lg-block">
+                    <i class="fa fa-paper-plane mr-2"></i>Get Quote
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+<!-- Navbar End -->
+
+<!-- Additional CSS for Enhanced Navbar -->
+<style>
+    /* Smooth Scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    /* Navbar Enhancements */
+    .navbar {
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        background-color: rgba(255, 255, 255, 0.98) !important;
+    }
+    
+    .navbar.scrolled {
+        padding-top: 0.5rem !important;
+        padding-bottom: 0.5rem !important;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important;
+    }
+    
+    /* Logo Animation */
+    .logo-container {
+        transition: transform 0.3s ease;
+    }
+    
+    .navbar-brand:hover .logo-container {
+        transform: scale(1.05);
+    }
+    
+    /* Navigation Links */
+    .nav-link {
+        font-weight: 500;
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        position: relative;
+        transition: all 0.3s ease;
+    }
+    
+    .nav-link::before {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 2px;
+        background: var(--primary);
+        transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::before,
+    .nav-link.active::before {
+        width: 80%;
+    }
+    
+    .nav-link:hover,
+    .nav-link.active {
+        color: var(--primary) !important;
+    }
+    
+    /* CTA Button Animations */
+    .btn-hire {
+        position: relative;
+        overflow: hidden;
+        z-index: 1;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+    }
+    
+    .btn-hire::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+        transition: left 0.5s ease;
+        z-index: -1;
+    }
+    
+    .btn-hire:hover::before {
+        left: 100%;
+    }
+    
+    .btn-hire:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 123, 255, 0.3);
+    }
+    
+    .btn-outline-primary {
+        transition: all 0.3s ease;
+    }
+    
+    .btn-outline-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(0, 123, 255, 0.2);
+    }
+    
+    /* Mobile Menu Improvements */
+    @media (max-width: 991.98px) {
+        .navbar-collapse {
+            background: white;
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .nav-link:last-child {
+            border-bottom: none;
+        }
+        
+        .nav-link i {
+            color: var(--primary);
+            width: 20px;
+        }
+    }
+    
+    /* Navbar Toggler Animation */
+    .navbar-toggler {
+        transition: all 0.3s ease;
+    }
+    
+    .navbar-toggler:focus {
+        box-shadow: none;
+        outline: none;
+    }
+    
+    .navbar-toggler:hover {
+        background-color: rgba(0, 123, 255, 0.1);
+    }
+</style>
+
+<!-- Enhanced Navbar JavaScript -->
+<script>
+    // Navbar scroll effect
+    $(window).scroll(function() {
+        if ($(this).scrollTop() > 50) {
+            $('.navbar').addClass('scrolled');
+        } else {
+            $('.navbar').removeClass('scrolled');
+        }
+    });
+    
+    // Active link on scroll
+    $(window).on('scroll', function() {
+        var scrollPos = $(document).scrollTop() + 100;
+        
+        $('.nav-link').each(function() {
+            var currLink = $(this);
+            var refElement = $(currLink.attr('href'));
+            
+            if (refElement.length > 0) {
+                if (refElement.position().top <= scrollPos && refElement.position().top + refElement.height() > scrollPos) {
+                    $('.nav-link').removeClass('active');
+                    currLink.addClass('active');
+                } else {
+                    currLink.removeClass('active');
+                }
+            }
+        });
+    });
+    
+    // Smooth scrolling for anchor links
+    $('.nav-link').on('click', function(e) {
+        if (this.hash !== '') {
+            e.preventDefault();
+            var hash = this.hash;
+            
+            $('html, body').animate({
+                scrollTop: $(hash).offset().top - 80
+            }, 800);
+            
+            // Collapse mobile menu after click
+            $('.navbar-collapse').collapse('hide');
+        }
+    });
+    
+    // Close mobile menu when clicking outside
+    $(document).on('click', function(e) {
+        if (!$(e.target).closest('.navbar').length) {
+            $('.navbar-collapse').collapse('hide');
+        }
+    });
+</script>
+
+    <!-- Video Modal Start -->
+    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>        
+                    <!-- 16:9 aspect ratio -->
+                    <div class="embed-responsive embed-responsive-16by9">
+                        <iframe class="embed-responsive-item" src="" id="video"  allowScriptAccess="always" allow="autoplay"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Video Modal End -->
+
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
+                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="FB_IMG_17436270311610952.jpg" alt="">
+                </div>
+                <div class="col-lg-7 text-center text-lg-left">
+                    <h3 class="text-white font-weight-normal mb-3">I'm</h3>
+                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Cyber Kats</h1>
+                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
+                    <div class="typed-text d-none">Web Designer, System Developer, Front & Back End Developer, Apps Developer, Server Manager</div>
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
+                        <a href="assets/cv.pdf" class="btn btn-outline-light mr-5" download>Download CV</a>
+                        <button type="button" class="btn-play" data-toggle="modal"
+                            data-src="https://www.youtube.com/embed/DWRcNpR6Kdc" data-target="#videoModal">
+                            <span></span>
+                        </button>
+                        <h5 class="font-weight-normal text-white m-0 ml-4 d-none d-sm-block">Play Video</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Header End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5" id="about">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">About</h1>
+                <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-5 pb-4 pb-lg-0">
+                    <img class="img-fluid rounded w-100" src="FB_IMG_17436270311610952.jpg" alt="">
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="mb-4"><strong>Full-Stack Developer</strong> | <strong>Tech Enthusiast</strong></p></h3>
+                    <p>"I am a Full-Stack Developer with 3 years of experience, specializing in creating high-performance, user-centric web applications from concept to deployment. My expertise spans the entire development stack, primarily leveraging React, Bootstrap, Tailwind, Html and Css for dynamic user interfaces and Node.js with Express, python/Django/Flask, Laravel for robust server-side logic and API design. I have a proven track record in optimizing SQL database queries to handle heavy traffic and ensure rapid data retrieval.
+
+                       As a dedicated Tech Enthusiast, I am passionate about staying ahead of the curve, constantly exploring new technologies like containerization via Docker to ensure my solutions are modern and scalable. My approach combines technical excellence with strong communication and problem-solving skills, allowing me to translate complex requirements into clean, efficient code. I am eager to contribute my full-stack expertise to innovative projects where I can drive development and deliver exceptional digital experiences.
+                    </p>
+                    <div class="row mb-3">
+                        <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Cyber Kats</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Birthday: <span class="text-secondary">15 Febuary 2004</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Degree: <span class="text-secondary">Master</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Experience: <span class="text-secondary">3 Years</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Phone: <span class="text-secondary">+256 762 899 641</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Email: <span class="text-secondary">chivankats@gmail.com</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Address: <span class="text-secondary">123 Street, Kampala, Uganda</span></h6></div>
+                        <div class="col-sm-6 py-2"><h6>Freelance: <span class="text-secondary">Available</span></h6></div>
+                    </div>
+                    <a href="seek.html" class="btn btn-outline-primary mr-4">Hire Me</a>
+                    <a href="https://chat.whatsapp.com/FfIe5YIqNoqHGIhlz7mvBf" class="btn btn-outline-primary">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Qualification Start -->
+    <div class="container-fluid py-5" id="qualification">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Quality</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Education & Expericence</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h3 class="mb-4">My Education</h3>
+                    <div class="border-left border-primary pt-2 pl-4 ml-2">
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Uganda | Certificate In CSE</h5>
+                            <p class="mb-2"><strong>Ronro Virtual University </strong> | <small></small></p>
+                            <p>•	Pursued comprehensive training in Computer Science and Engineering.•	 Covering advanced programming, algorithms, system architecture, and database management. Engaged in research and collaborative projects that enhanced problem-solving, critical thinking.
+                                •	  practical application of modern technologies
+                            </p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Uganda | Uganda Certificate of Education</h5>
+                            <p class="mb-2"><strong>Janan Secondary School</strong> | <small></small></p>
+                            <p>•	Gained strong foundation in sciences and humanities. •	Emphasized technical subjects such as Computer Studies, Mathematics, and ICT. •	Participated in school-based ICT projects and coding clubs. </p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Uganda | Primary Leaving Certificate</h5>
+                            <p class="mb-2"><strong>Magodes Primary School</strong> | <small></small></p>
+                            <p>•	Built early literacy and numeracy skills. •	Gained first exposure to computing and problem-solving. Developed interest in technology through school programs and hands-on practice. </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h3 class="mb-4">My Expericence</h3>
+                    <div class="border-left border-primary pt-2 pl-4 ml-2">
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Freelance Web & System Developer</h5>
+                            <p class="mb-2"><strong>Soft Company</strong> | <small></small></p>
+                            <p>Designed and developed responsive websites and web systems for small businesses and local organizations. Created POS and inventory systems for local pharmacies and small shops. Integrated third-party APIs to enhance system functionality. Developed dashboards for client data tracking and management</p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Server & System Administrator</h5>
+                            <p class="mb-2"><strong>Soft Company</strong> | <small></small></p>
+                            <p>Installed and configured Linux/Ubuntu servers for hosting websites and systems. Set up Apache, MySQL, and phpMyAdmin environments using XAMPP and manual configurations. Ensured system security through regular updates, firewall settings, and backup automation.</p>
+                        </div>
+                        <div class="position-relative mb-4">
+                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
+                            <h5 class="font-weight-bold mb-1">Digital Marketing & Data Analysis (self-driven)</h5>
+                            <p class="mb-2"><strong>Soft Company</strong> | <small></small></p>
+                            <p>Managed social media pages and ran targeted campaigns using Facebook Ads, Google Ads, and SEO strategies to boost online visibility. Conducted data entry and analysis for client surveys using Excel, Google Sheets, and Python (Pandas). •	Created visual reports and presentations to interpret digital performance metrics.Helped optimize user experiences and conversions for small e-commerce platforms.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Qualification End -->
+
+
+    <!-- Skill Start -->
+    <div class="container-fluid py-5" id="skill">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Skills</h1>
+                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">HTML</h6>
+                            <h6 class="font-weight-bold">97%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">CSS</h6>
+                            <h6 class="font-weight-bold">95%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">PHP</h6>
+                            <h6 class="font-weight-bold">90%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">Javascript</h6>
+                            <h6 class="font-weight-bold">90%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">Python</h6>
+                            <h6 class="font-weight-bold">95%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                    <div class="skill mb-4">
+                        <div class="d-flex justify-content-between">
+                            <h6 class="font-weight-bold">Wordpress</h6>
+                            <h6 class="font-weight-bold">92%</h6>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-info" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Skill End -->
+
+
+    <!-- Services Start -->
+    <div class="container-fluid pt-5" id="service">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Service</h1>
+                <h1 class="position-absolute text-uppercase text-primary">My Services</h1>
+            </div>
+            <div class="row pb-3">
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-laptop service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Web Design</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">System Development</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fab fa-2x fa-android service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Apps Development</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fab fa-2x fa-apple service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Server Management</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-search service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">SEO</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 col-md-6 text-center mb-5">
+                    <div class="d-flex align-items-center justify-content-center mb-4">
+                        <i class="fa fa-2x fa-edit service-icon bg-primary text-white mr-3"></i>
+                        <h4 class="font-weight-bold m-0">Digital Marketing</h4>
+                    </div>
+                    <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+                    <a class="border-bottom border-primary text-decoration-none" href="">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Services End -->
+
+
+    <!-- Portfolio Start -->
+    <div class="container-fluid pt-5 pb-3" id="portfolio">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Gallery</h1>
+                <h1 class="position-absolute text-uppercase text-primary">My Portfolio</h1>
+            </div>
+            <div class="row">
+                <div class="col-12 text-center mb-2">
+                    <ul class="list-inline mb-4" id="portfolio-flters">
+                        <li class="btn btn-sm btn-outline-primary m-1 active"  data-filter="*">All</li>
+                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".first">Design</li>
+                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Development</li>
+                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">Marketing</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row portfolio-container">
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-1.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-1.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-2.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-2.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-3.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-3.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-4.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-4.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-5.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-5.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
+                    <div class="position-relative overflow-hidden mb-2">
+                        <img class="img-fluid rounded w-100" src="img/portfolio-6.jpg" alt="">
+                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
+                            <a href="img/portfolio-6.jpg" data-lightbox="portfolio">
+                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Portfolio End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid py-5" id="testimonial">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Review</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Clients Say</h1>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="owl-carousel testimonial-carousel">
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
+                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-1.jpg" style="width: 80px; height: 80px;">
+                            <h5 class="font-weight-bold m-0">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
+                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-2.jpg" style="width: 80px; height: 80px;">
+                            <h5 class="font-weight-bold m-0">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                        <div class="text-center">
+                            <i class="fa fa-3x fa-quote-left text-primary mb-4"></i>
+                            <h4 class="font-weight-light mb-4">Dolor eirmod diam stet kasd sed. Aliqu rebum est eos. Rebum elitr dolore et eos labore, stet justo sed est sed. Diam sed sed dolor stet accusam amet eirmod eos, labore diam clita</h4>
+                            <img class="img-fluid rounded-circle mx-auto mb-3" src="img/testimonial-3.jpg" style="width: 80px; height: 80px;">
+                            <h5 class="font-weight-bold m-0">Client Name</h5>
+                            <span>Profession</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Blog Start -->
+    <div class="container-fluid pt-5" id="blog">
+        <div class="container">
+            <div class="position-relative d-flex align-items-center justify-content-center">
+                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Blog</h1>
+                <h1 class="position-absolute text-uppercase text-primary">Latest Blog</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 mb-5">
+                    <div class="position-relative mb-4">
+                        <img class="img-fluid rounded w-100" src="img/blog-1.jpg" alt="">
+                        <div class="blog-date">
+                            <h4 class="font-weight-bold mb-n1">01</h4>
+                            <small class="text-white text-uppercase">Jan</small>
+                        </div>
+                    </div>
+                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
+                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <div class="position-relative mb-4">
+                        <img class="img-fluid rounded w-100" src="img/blog-2.jpg" alt="">
+                        <div class="blog-date">
+                            <h4 class="font-weight-bold mb-n1">01</h4>
+                            <small class="text-white text-uppercase">Jan</small>
+                        </div>
+                    </div>
+                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
+                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
+                </div>
+                <div class="col-lg-4 mb-5">
+                    <div class="position-relative mb-4">
+                        <img class="img-fluid rounded w-100" src="img/blog-3.jpg" alt="">
+                        <div class="blog-date">
+                            <h4 class="font-weight-bold mb-n1">01</h4>
+                            <small class="text-white text-uppercase">Jan</small>
+                        </div>
+                    </div>
+                    <h5 class="font-weight-medium mb-4">Rebum lorem no eos ut ipsum diam tempor sed rebum elitr ipsum</h5>
+                    <a class="btn btn-sm btn-outline-primary py-2" href="">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Blog End -->
+
+
+   <!-- Contact Start -->
+<div class="container-fluid py-5" id="contact">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="position-relative d-flex align-items-center justify-content-center mb-5">
+            <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Contact</h1>
+            <h1 class="position-absolute text-uppercase text-primary">Get In Touch</h1>
+        </div>
+        
+        <div class="row">
+            <!-- Contact Information Cards -->
+            <div class="col-lg-4 mb-4">
+                <div class="card border-0 shadow-lg h-100 contact-info-card">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3">
+                            <i class="fa fa-map-marker-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="font-weight-bold mb-3">Our Location</h5>
+                        <p class="text-muted mb-0">Kampala, bweyogerere<br>Uganda<br>East Africa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card border-0 shadow-lg h-100 contact-info-card">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3">
+                            <i class="fa fa-phone-alt fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="font-weight-bold mb-3">Call Us</h5>
+                        <p class="text-muted mb-0">+256 762 899 621<br>+256 705 221 604<br>Mon - Fri, 9AM - 6PM EAT</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 mb-4">
+                <div class="card border-0 shadow-lg h-100 contact-info-card">
+                    <div class="card-body text-center p-4">
+                        <div class="icon-box mb-3">
+                            <i class="fa fa-envelope fa-3x text-primary"></i>
+                        </div>
+                        <h5 class="font-weight-bold mb-3">Email Us</h5>
+                        <p class="text-muted mb-0">chivankats@gmail.com<br>support@cyberkats.com<br>24/7 Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Contact Form Section -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-10">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-body p-5">
+                        <h3 class="text-center mb-4 font-weight-bold">Send Us a Message</h3>
+                        <p class="text-center text-muted mb-5">Have a question or want to work together? Fill out the form below and we'll get back to you within 24 hours.</p>
+                        
+                        <!-- Alert Messages -->
+                        <div id="formAlerts"></div>
+                        
+                        <!-- Contact Form -->
+                        <form id="contactForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="name" class="font-weight-bold">Full Name <span class="text-danger">*</span></label>
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-primary text-white"><i class="fa fa-user"></i></span>
+                                        </div>
+                                        <input type="text" class="form-control form-control-lg" id="name" name="name" placeholder="cyber kats" required>
+                                        <div class="invalid-feedback">Please enter your name.</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group col-md-6">
+                                    <label for="email" class="font-weight-bold">Email Address <span class="text-danger">*</span></label>
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-primary text-white"><i class="fa fa-envelope"></i></span>
+                                        </div>
+                                        <input type="email" class="form-control form-control-lg" id="email" name="email" placeholder="cyber@example.com" required>
+                                        <div class="invalid-feedback">Please enter a valid email address.</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="phone" class="font-weight-bold">Phone Number</label>
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-primary text-white"><i class="fa fa-phone"></i></span>
+                                        </div>
+                                        <input type="tel" class="form-control form-control-lg" id="phone" name="phone" placeholder="+256 762 899 641">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group col-md-6">
+                                    <label for="subject" class="font-weight-bold">Subject <span class="text-danger">*</span></label>
+                                    <div class="input-group">
+                                        <div class="input-group-prepend">
+                                            <span class="input-group-text bg-primary text-white"><i class="fa fa-tag"></i></span>
+                                        </div>
+                                        <select class="form-control form-control-lg" id="subject" name="subject" required>
+                                            <option value="">Select a subject...</option>
+                                            <option value="general">General Inquiry</option>
+                                            <option value="project">Project Discussion</option>
+                                            <option value="support">Technical Support</option>
+                                            <option value="partnership">Partnership Opportunity</option>
+                                            <option value="career">Career Inquiry</option>
+                                            <option value="other">Other</option>
+                                        </select>
+                                        <div class="invalid-feedback">Please select a subject.</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message" class="font-weight-bold">Message <span class="text-danger">*</span></label>
+                                <textarea class="form-control form-control-lg" id="message" name="message" rows="6" placeholder="Tell us about your project or inquiry..." required></textarea>
+                                <div class="invalid-feedback">Please enter your message (minimum 10 characters).</div>
+                                <small class="form-text text-muted"><span id="charCount">0</span>/1000 characters</small>
+                            </div>
+                            
+                            <!-- Privacy Policy Checkbox -->
+                            <div class="form-group">
+                                <div class="custom-control custom-checkbox">
+                                    <input type="checkbox" class="custom-control-input" id="privacy" required>
+                                    <label class="custom-control-label" for="privacy">
+                                        I agree to the <a href="#" class="text-primary">Privacy Policy</a> and <a href="#" class="text-primary">Terms of Service</a> <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="invalid-feedback">You must agree before submitting.</div>
+                                </div>
+                            </div>
+                            
+                            <!-- Submit Button with Loading State -->
+                            <div class="text-center mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg px-5 py-3" id="submitBtn">
+                                    <i class="fa fa-paper-plane mr-2"></i>
+                                    <span id="btnText">Send Message</span>
+                                    <span id="btnSpinner" class="spinner-border spinner-border-sm ml-2 d-none" role="status" aria-hidden="true"></span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Map Section (Optional) -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="card border-0 shadow-lg">
+                    <div class="card-body p-0">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d255282.35853087244!2d32.37828084999999!3d0.3475964!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb6c6b7f3c3f%3A0x6b8f8f8f8f8f8f8f!2sKampala%2C%20Uganda!5e0!3m2!1sen!2sus!4v1635180474668!5m2!1sen!2sus" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Contact End -->
+
+<!-- Enhanced CSS -->
+<style>
+    /* Contact Info Cards */
+    .contact-info-card {
+        transition: all 0.3s ease;
+        border-radius: 15px;
+    }
+    
+    .contact-info-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+    }
+    
+    .icon-box {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 123, 255, 0.1);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+    }
+    
+    .contact-info-card:hover .icon-box {
+        background: var(--primary);
+        transform: scale(1.1);
+    }
+    
+    .contact-info-card:hover .icon-box i {
+        color: white !important;
+    }
+    
+    /* Form Styling */
+    .form-control:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    
+    .form-control-lg {
+        border-radius: 0.5rem;
+    }
+    
+    .input-group-text {
+        border-radius: 0.5rem 0 0 0.5rem;
+    }
+    
+    /* Button Animation */
+    #submitBtn {
+        position: relative;
+        overflow: hidden;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    }
+    
+    #submitBtn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    }
+    
+    #submitBtn:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+    }
+    
+    /* Alert Animations */
+    .alert {
+        animation: slideDown 0.5s ease;
+        border-radius: 10px;
+    }
+    
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    /* Character Counter */
+    #charCount {
+        font-weight: bold;
+        color: var(--primary);
+    }
+</style>
+
+<!-- Enhanced JavaScript -->
+<script>
+(function() {
+    'use strict';
+    
+    const form = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const btnText = document.getElementById('btnText');
+    const btnSpinner = document.getElementById('btnSpinner');
+    const alertContainer = document.getElementById('formAlerts');
+    const messageField = document.getElementById('message');
+    const charCount = document.getElementById('charCount');
+    
+    // Character counter
+    messageField.addEventListener('input', function() {
+        const count = this.value.length;
+        charCount.textContent = count;
+        
+        if (count > 500) {
+            this.value = this.value.substring(0, 500);
+            charCount.textContent = 500;
+        }
+    });
+    
+    // Phone number formatting
+    const phoneInput = document.getElementById('phone');
+    phoneInput.addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.length > 0) {
+            if (value.length <= 3) {
+                value = `(${value}`;
+            } else if (value.length <= 6) {
+                value = `(${value.slice(0, 3)}) ${value.slice(3)}`;
+            } else {
+                value = `(${value.slice(0, 3)}) ${value.slice(3, 6)}-${value.slice(6, 10)}`;
+            }
+        }
+        e.target.value = value;
+    });
+    
+    // Form submission
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        
+        // Clear previous alerts
+        alertContainer.innerHTML = '';
+        
+        // Validate form
+        if (!form.checkValidity()) {
+            form.classList.add('was-validated');
+            showAlert('Please fill in all required fields correctly.', 'danger');
+            return;
+        }
+        
+        // Additional message length validation
+        if (messageField.value.length < 10) {
+            messageField.setCustomValidity('Message must be at least 10 characters long.');
+            form.classList.add('was-validated');
+            showAlert('Message must be at least 10 characters long.', 'danger');
+            return;
+        } else {
+            messageField.setCustomValidity('');
+        }
+        
+        // Disable submit button and show loading
+        submitBtn.disabled = true;
+        btnText.textContent = 'Sending...';
+        btnSpinner.classList.remove('d-none');
+        
+        // Collect form data
+        const formData = {
+            name: document.getElementById('name').value,
+            email: document.getElementById('email').value,
+            phone: phoneInput.value,
+            subject: document.getElementById('subject').value,
+            message: messageField.value,
+            timestamp: new Date().toISOString()
+        };
+        
+        // Send to backend
+        sendMessage(formData);
+    });
+    
+    // Function to send message to backend
+    function sendMessage(data) {
+        // Netlify Function endpoint
+        const apiEndpoint = '/.netlify/functions/contact';
+        
+        fetch(apiEndpoint, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(result => {
+            if (result.success) {
+                showAlert('Message sent successfully! We\'ll get back to you soon.', 'success');
+                form.reset();
+                form.classList.remove('was-validated');
+                charCount.textContent = '0';
+                
+                // Send confirmation email (handled by backend)
+                // Track analytics event
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'form_submission', {
+                        'event_category': 'Contact',
+                        'event_label': 'Contact Form'
+                    });
+                }
+            } else {
+                showAlert('Failed to send message. Please try again or contact us directly.', 'danger');
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            showAlert('An error occurred. Please try again later or email us directly at info@cyberkats.com', 'danger');
+        })
+        .finally(() => {
+            // Re-enable submit button
+            submitBtn.disabled = false;
+            btnText.textContent = 'Send Message';
+            btnSpinner.classList.add('d-none');
+        });
+    }
+    
+    // Function to show alerts
+    function showAlert(message, type) {
+        const alertDiv = document.createElement('div');
+        alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+        alertDiv.innerHTML = `
+            <strong>${type === 'success' ? 'Success!' : 'Error!'}</strong> ${message}
+            <button type="button" class="close" data-dismiss="alert">
+                <span>&times;</span>
+            </button>
+        `;
+        alertContainer.appendChild(alertDiv);
+        
+        // Scroll to alert
+        alertDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        
+        // Auto dismiss after 5 seconds
+        setTimeout(() => {
+            $(alertDiv).alert('close');
+        }, 5000);
+    }
+    
+    // Email validation
+    const emailInput = document.getElementById('email');
+    emailInput.addEventListener('blur', function() {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (this.value && !emailRegex.test(this.value)) {
+            this.setCustomValidity('Please enter a valid email address.');
+        } else {
+            this.setCustomValidity('');
+        }
+    });
+})();
+</script>
+<!-- Enhanced CSS -->
+<style>
+    /* Contact Info Cards */
+    .contact-info-card {
+        transition: all 0.3s ease;
+        border-radius: 15px;
+    }
+    
+    .contact-info-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+    }
+    
+    .icon-box {
+        width: 80px;
+        height: 80px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 123, 255, 0.1);
+        border-radius: 50%;
+        transition: all 0.3s ease;
+    }
+    
+    .contact-info-card:hover .icon-box {
+        background: var(--primary);
+        transform: scale(1.1);
+    }
+    
+    .contact-info-card:hover .icon-box i {
+        color: white !important;
+    }
+    
+    /* Form Styling */
+    .form-control:focus {
+        border-color: var(--primary);
+        box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+    }
+    
+    .form-control-lg {
+        border-radius: 0.5rem;
+    }
+    
+    .input-group-text {
+        border-radius: 0.5rem 0 0 0.5rem;
+    }
+    
+    /* Button Animation */
+    #submitBtn {
+        position: relative;
+        overflow: hidden;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+    }
+    
+    #submitBtn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+    }
+    
+    #submitBtn:disabled {
+        opacity: 0.7;
+        cursor: not-allowed;
+    }
+    
+    /* Alert Animations */
+    .alert {
+        animation: slideDown 0.5s ease;
+        border-radius: 10px;
+    }
+    
+    @keyframes slideDown {
+        from {
+            opacity: 0;
+            transform: translateY(-20px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    
+    /* Character Counter */
+    #charCount {
+        font-weight: bold;
+        color: var(--primary);
+    }
+</style>
+
+<!-- Enhanced JavaScript -->
+<script>
+(function() {
+    'use strict';
+    
+    const form = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const btnText = document.getElementById('btnText');
+    const btnSpinner = document.getElementById('btnSpinner');
+    const alertContainer = document.getElementById('formAlerts');
+    const messageField = document.getElementById('message');
+    const charCount = document.getElementById('charCount');
+    
+    // Character counter
+    messageField.addEventListener('input', function() {
+        const count = this.value.length;
+        charCount.textContent = count;
+        
+        if (count > 500) {
+            this.value = this.value.substring(0, 500);
+            charCount.textContent = 500;
+        }
+    });
+    
+    // Phone number formatting
+    const phoneInput = document.getElementById('phone');
+    phoneInput.addEventListener('input', function(e) {
+        let value = e.target.value.replace(/\D/g, '');
+        if (value.length > 0) {
+            if (value.length <= 3) {
+                value = `(${value}`;
+            } else if (value.length <= 6) {
+                value = `(${value.slice(0, 3)}) ${value.slice(3)}`;
+            } else {
+                value = `(${value.slice(0, 3)}) ${value.slice(3, 6)}-${value.slice(6, 10)}`;
+            }
+        }
+        e.target.value = value;
+    });
+    
+    // Form submission
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        event.stopPropagation();
+        
+        // Clear previous alerts
+        alertContainer.innerHTML = '';
+        
+        // Validate form
+        if (!form.checkValidity()) {
+            form.classList.add('was-validated');
+            showAlert('Please fill in all required fields correctly.', 'danger');
+            return;
+        }
+        
+        // Additional message length validation
+        if (messageField.value.length < 10) {
+            messageField.setCustomValidity('Message must be at least 10 characters long.');
+            form.classList.add('was-validated');
+            showAlert('Message must be at least 10 characters long.', 'danger');
+            return;
+        } else {
+            messageField.setCustomValidity('');
+        }
+        
+        // Disable submit button and show loading
+        submitBtn.disabled = true;
+        btnText.textContent = 'Sending...';
+        btnSpinner.classList.remove('d-none');
+        
+        // Collect form data
+        const formData = {
+            name: document.getElementById('name').value,
+            email: document.getElementById('email').value,
+            phone: phoneInput.value,
+            subject: document.getElementById('subject').value,
+            message: messageField.value,
+            timestamp: new Date().toISOString()
+        };
+        
+        // Send to backend
+        sendMessage(formData);
+    });
+    
+    // Function to send message to backend
+    function sendMessage(data) {
+        // Replace this URL with your actual backend endpoint
+        const apiEndpoint = 'contact.php'; // or '/api/contact' for Node.js
+        
+        fetch(apiEndpoint, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(data)
+        })
+        .then(response => response.json())
+        .then(result => {
+            if (result.success) {
+                showAlert('Message sent successfully! We\'ll get back to you soon.', 'success');
+                form.reset();
+                form.classList.remove('was-validated');
+                charCount.textContent = '0';
+                
+                // Send confirmation email (handled by backend)
+                // Track analytics event
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'form_submission', {
+                        'event_category': 'Contact',
+                        'event_label': 'Contact Form'
+                    });
+                }
+            } else {
+                showAlert('Failed to send message. Please try again or contact us directly.', 'danger');
+            }
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            showAlert('An error occurred. Please try again later or email us directly at info@cyberkats.com', 'danger');
+        })
+        .finally(() => {
+            // Re-enable submit button
+            submitBtn.disabled = false;
+            btnText.textContent = 'Send Message';
+            btnSpinner.classList.add('d-none');
+        });
+    }
+    
+    // Function to show alerts
+    function showAlert(message, type) {
+        const alertDiv = document.createElement('div');
+        alertDiv.className = `alert alert-${type} alert-dismissible fade show`;
+        alertDiv.innerHTML = `
+            <strong>${type === 'success' ? 'Success!' : 'Error!'}</strong> ${message}
+            <button type="button" class="close" data-dismiss="alert">
+                <span>&times;</span>
+            </button>
+        `;
+        alertContainer.appendChild(alertDiv);
+        
+        // Scroll to alert
+        alertDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        
+        // Auto dismiss after 5 seconds
+        setTimeout(() => {
+            $(alertDiv).alert('close');
+        }, 5000);
+    }
+    
+    // Email validation
+    const emailInput = document.getElementById('email');
+    emailInput.addEventListener('blur', function() {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (this.value && !emailRegex.test(this.value)) {
+            this.setCustomValidity('Please enter a valid email address.');
+        } else {
+            this.setCustomValidity('');
+        }
+    });
+})();
+</script>
+
+<!-- Footer Start -->
+<div class="container-fluid bg-dark text-light mt-5 pt-5">
+    <div class="container py-5">
+        <div class="row">
+            <!-- Company Info Column -->
+            <div class="col-lg-4 col-md-6 mb-5">
+                <h4 class="text-primary mb-4">Cyber Kats</h4>
+                <p class="mb-2">Leading the way in innovative digital solutions. We transform ideas into powerful digital experiences.</p>
+                <div class="d-flex justify-content-start mt-4">
+                    <a class="btn btn-outline-light btn-social mr-2" href="https://www.twitter.com" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social mr-2" href="https://www.facebook.com" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social mr-2" href="https://www.linkedin.com" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-outline-light btn-social" href="https://www.instagram.com" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links Column -->
+            <div class="col-lg-2 col-md-6 mb-5">
+                <h5 class="text-primary mb-4">Quick Links</h5>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-light mb-2" href="#about"><i class="fa fa-angle-right mr-2"></i>About Us</a>
+                    <a class="text-light mb-2" href="#services"><i class="fa fa-angle-right mr-2"></i>Services</a>
+                    <a class="text-light mb-2" href="#portfolio"><i class="fa fa-angle-right mr-2"></i>Portfolio</a>
+                    <a class="text-light mb-2" href="#team"><i class="fa fa-angle-right mr-2"></i>Our Team</a>
+                    <a class="text-light" href="#contact"><i class="fa fa-angle-right mr-2"></i>Contact</a>
+                </div>
+            </div>
+            
+            <!-- Support Column -->
+            <div class="col-lg-2 col-md-6 mb-5">
+                <h5 class="text-primary mb-4">Support</h5>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-light mb-2" href="#privacy"><i class="fa fa-angle-right mr-2"></i>Privacy Policy</a>
+                    <a class="text-light mb-2" href="#terms"><i class="fa fa-angle-right mr-2"></i>Terms of Service</a>
+                    <a class="text-light mb-2" href="#faq"><i class="fa fa-angle-right mr-2"></i>FAQs</a>
+                    <a class="text-light mb-2" href="#help"><i class="fa fa-angle-right mr-2"></i>Help Center</a>
+                    <a class="text-light" href="#careers"><i class="fa fa-angle-right mr-2"></i>Careers</a>
+                </div>
+            </div>
+            
+            <!-- Contact Info Column -->
+            <div class="col-lg-4 col-md-6 mb-5">
+                <h5 class="text-primary mb-4">Get In Touch</h5>
+                <p><i class="fa fa-map-marker-alt mr-2"></i>123 Street, City, Country</p>
+                <p><i class="fa fa-phone-alt mr-2"></i>+123 456 7890</p>
+                <p><i class="fa fa-envelope mr-2"></i>info@cyberkats.com</p>
+                <div class="mt-4">
+                    <h6 class="text-primary mb-3">Newsletter</h6>
+                    <form>
+                        <div class="input-group">
+                            <input type="email" class="form-control border-light" placeholder="Your Email" aria-label="Email">
+                            <div class="input-group-append">
+                                <button class="btn btn-primary px-3" type="submit">Subscribe</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Copyright Bar -->
+    <div class="container-fluid bg-primary text-white py-4 px-sm-3 px-md-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-left mb-3 mb-md-0">
+                    <p class="m-0">&copy; <span id="currentYear"></span> <a class="text-white font-weight-bold" href="https://cyberkats.com">Cyber Kats</a>. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-right">
+                    <p class="m-0">Designed & Developed by <a class="text-white font-weight-bold" href="https://cyberkats.com">Cyber Kats</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+<!-- Scroll to Bottom -->
+<i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
+
+<!-- Back to Top -->
+<a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+<!-- JavaScript Libraries -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+<script src="lib/typed/typed.min.js"></script>
+<script src="lib/easing/easing.min.js"></script>
+<script src="lib/waypoints/waypoints.min.js"></script>
+<script src="lib/owlcarousel/owl.carousel.min.js"></script>
+<script src="lib/isotope/isotope.pkgd.min.js"></script>
+<script src="lib/lightbox/js/lightbox.min.js"></script>
+
+<!-- Contact Javascript File -->
+<script src="mail/jqBootstrapValidation.min.js"></script>
+<script src="mail/contact.js"></script>
+
+<!-- Template Javascript -->
+<script src="js/main.js"></script>
+
+<!-- Dynamic Year Update -->
+<script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+</script>
+</body>
+
+</html>

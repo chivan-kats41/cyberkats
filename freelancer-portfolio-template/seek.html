@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Inquiry Form</title>
+    <style>
+        :root {
+            --primary-color: #4361ee;
+            --secondary-color: #3f37c9;
+            --accent-color: #4895ef;
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+            --success-color: #4bb543;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: #f5f7ff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        
+        .form-container {
+            width: 100%;
+            max-width: 600px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            margin: 2rem;
+        }
+        
+        .form-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .form-header h2 {
+            color: var(--primary-color);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-header p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .form-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+        
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background-color: var(--light-color);
+        }
+        
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.2);
+        }
+        
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+        }
+        
+        .select-wrapper {
+            position: relative;
+        }
+        
+        .select-wrapper::after {
+            content: "▼";
+            font-size: 0.8rem;
+            color: #666;
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            pointer-events: none;
+        }
+        
+        select.form-control {
+            appearance: none;
+            padding-right: 30px;
+        }
+        
+        .btn-submit {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 14px 24px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .btn-submit:hover {
+            background-color: var(--secondary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(67, 97, 238, 0.3);
+        }
+        
+        .btn-submit:active {
+            transform: translateY(0);
+        }
+        
+        .form-footer {
+            text-align: center;
+            margin-top: 1.5rem;
+            font-size: 0.8rem;
+            color: #666;
+        }
+        
+        /* Validation styles */
+        .form-control.invalid {
+            border-color: #ff3860;
+        }
+        
+        .error-message {
+            color: #ff3860;
+            font-size: 0.8rem;
+            margin-top: 0.3rem;
+            display: none;
+        }
+        
+        /* Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .form-group {
+            animation: fadeIn 0.5s ease forwards;
+        }
+        
+        .form-group:nth-child(1) { animation-delay: 0.1s; }
+        .form-group:nth-child(2) { animation-delay: 0.2s; }
+        .form-group:nth-child(3) { animation-delay: 0.3s; }
+        .form-group:nth-child(4) { animation-delay: 0.4s; }
+        .form-group:nth-child(5) { animation-delay: 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <div class="form-header">
+            <h2>Let's Work Together</h2>
+            <p>Fill out the form below and we'll get back to you within few minutes</p>
+        </div>
+        
+        <form id="projectInquiryForm">
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" class="form-control" placeholder="John Doe" required>
+                <div class="error-message" id="name-error">Please enter your full name</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" class="form-control" placeholder="your.email@example.com" required>
+                <div class="error-message" id="email-error">Please enter a valid email address</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="projectDetails">Project Details</label>
+                <textarea id="projectDetails" class="form-control" placeholder="Describe your project goals, requirements, and any specific needs..." required></textarea>
+                <div class="error-message" id="projectDetails-error">Please provide project details</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="budgetRange">Budget Range</label>
+                <div class="select-wrapper">
+                    <select id="budgetRange" class="form-control" required>
+                        <option value="" disabled selected>Select your budget range</option>
+                        <option value="1k-5k">$1,000 - $5,000</option>
+                        <option value="5k-15k">$5,000 - $15,000</option>
+                        <option value="15k-50k">$15,000 - $50,000</option>
+                        <option value="50k+">$50,000+</option>
+                        <option value="undecided">Not sure yet</option>
+                    </select>
+                </div>
+                <div class="error-message" id="budgetRange-error">Please select a budget range</div>
+            </div>
+            
+            <div class="form-group">
+                <label for="timeline">Project Timeline</label>
+                <div class="select-wrapper">
+                    <select id="timeline" class="form-control" required>
+                        <option value="" disabled selected>Select your timeline</option>
+                        <option value="1-3months">1-3 months</option>
+                        <option value="3-6months">3-6 months</option>
+                        <option value="6-12months">6-12 months</option>
+                        <option value="12+months">12+ months</option>
+                        <option value="flexible">Flexible</option>
+                    </select>
+                </div>
+                <div class="error-message" id="timeline-error">Please select a timeline</div>
+            </div>
+            
+            <button type="submit" class="btn-submit">Let's Do It!</button>
+        </form>
+        
+        <div class="form-footer">
+            <p>Your information is secure and will never be shared with third parties.</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('projectInquiryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reset error states
+            document.querySelectorAll('.form-control').forEach(el => el.classList.remove('invalid'));
+            document.querySelectorAll('.error-message').forEach(el => el.style.display = 'none');
+            
+            let isValid = true;
+            
+            // Validate name
+            const name = document.getElementById('name');
+            if (!name.value.trim()) {
+                name.classList.add('invalid');
+                document.getElementById('name-error').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate email
+            const email = document.getElementById('email');
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email.value)) {
+                email.classList.add('invalid');
+                document.getElementById('email-error').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate project details
+            const projectDetails = document.getElementById('projectDetails');
+            if (!projectDetails.value.trim()) {
+                projectDetails.classList.add('invalid');
+                document.getElementById('projectDetails-error').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate budget range
+            const budgetRange = document.getElementById('budgetRange');
+            if (!budgetRange.value) {
+                budgetRange.classList.add('invalid');
+                document.getElementById('budgetRange-error').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Validate timeline
+            const timeline = document.getElementById('timeline');
+            if (!timeline.value) {
+                timeline.classList.add('invalid');
+                document.getElementById('timeline-error').style.display = 'block';
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Form is valid - you would typically send data to server here
+                alert('Thank you for your submission! We will contact you soon.');
+                this.reset();
+            }
+        });
+        
+        // Add focus styling for better UX
+        document.querySelectorAll('.form-control').forEach(el => {
+            el.addEventListener('focus', function() {
+                this.parentNode.querySelector('label').style.color = 'var(--primary-color)';
+            });
+            
+            el.addEventListener('blur', function() {
+                this.parentNode.querySelector('label').style.color = 'var(--dark-color)';
+            });
+        });
+    </script>
+</body>
+</html>
